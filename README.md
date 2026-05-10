@@ -3,7 +3,7 @@ Nome: Riquelme Santos da Mata
 Turma: CCPH2
 
 ## Documentação da atividade realizada na aula 8
-A atividade é uma continuação da atividade 7, onde precisamos aplicar o conceito de polimorfismo no projeto pessoal.
+A atividade é uma continuação da atividade 7, onde precisamos aplicar o conceito de classe abstrata no projeto pessoal.
 
 ### Repositório model
 A classe Pet foi classificada como classe abstrata, assim ela não será instanciada e um objeto genérico não será definido. 
