@@ -25,7 +25,7 @@ public abstract String emitirSom();
 ### Perguntas de reflexão
 "No nosso loop for (Veiculo veiculo : frota), a variável veiculo é do tipo genérico Veiculo. Se esquecêssemos de criar o método calcularAutonomia() lá na classe mãe Veiculo, nós conseguiríamos chamá-lo dentro do loop, mesmo sabendo que ele existe dentro do Carro e da Moto? Por que o contrato precisa existir na base da hierarquia?"
 
-Resposta: Não. Não. Veículo é um conceito abstrato que existe para agrupar características comuns — o que existe concretamente são carros, motos, caminhões. No código, a mesma lógica se aplica.
+Resposta: Não. Veículo é um conceito abstrato que existe para agrupar características comuns — o que existe concretamente são carros, motos, caminhões. No código, a mesma lógica se aplica.
 
 ---
 
